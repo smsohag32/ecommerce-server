@@ -1,3 +1,0 @@
-## ecommerce project.
-
-## Server side
